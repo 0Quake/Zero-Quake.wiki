@@ -1,1 +1,1 @@
-[アプリホームページ](https://zeroquake.wwww.jp/)からダウンロードができます。
+地震情報アプリ Zero Quakeは、[アプリホームページ](https://zeroquake.wwww.jp/)からダウンロードができます。
