@@ -1,4 +1,4 @@
-** [ホーム](https://github.com/0Quake/Zero-Quake/wiki)**
+ [**ホーム**](https://github.com/0Quake/Zero-Quake/wiki)
 
 ## はじめての方
 * [導入](https://github.com/0Quake/Zero-Quake/wiki/%E5%B0%8E%E5%85%A5)
