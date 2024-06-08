@@ -5,6 +5,7 @@
 
 ## 機能解説
 * [シミュレーション機能](https://github.com/0Quake/Zero-Quake/wiki/%E3%82%B7%E3%83%9F%E3%83%A5%E3%83%AC%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E6%A9%9F%E8%83%BD)
+* [音声合成（読み上げ）](https://github.com/0Quake/Zero-Quake/wiki/%E9%9F%B3%E5%A3%B0%E5%90%88%E6%88%90)
 
 ## 設定
 * [初期設定](https://github.com/0Quake/Zero-Quake/wiki/%E5%88%9D%E6%9C%9F%E8%A8%AD%E5%AE%9A)  
